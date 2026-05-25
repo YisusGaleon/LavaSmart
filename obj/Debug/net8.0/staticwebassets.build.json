@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "v51bXiPssCAnbemdlDD+UL0tPOapTOnN447podCblWo=",
+  "Source": "lavasmartServer",
+  "BasePath": "_content/lavasmartServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,6 @@
+@lavasmartServer_HostAddress = http://localhost:5212
+
+GET {{lavasmartServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
